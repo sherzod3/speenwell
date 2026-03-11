@@ -1,0 +1,16 @@
+{
+  "name": "feberlic-sovga-bot",
+  "version": "1.0.0",
+  "description": "Feberlic Omad Gildiragi — Telegram Bot",
+  "main": "feberlic_bot.js",
+  "scripts": {
+    "start": "node feberlic_bot.js",
+    "dev": "nodemon feberlic_bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.66.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.0"
+  }
+}
